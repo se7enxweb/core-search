@@ -1,12 +1,12 @@
 {
-    "name": "ibexa/core-search",
+    "name": "se7enxweb/core-search",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "keywords": [
         "ibexa-dxp"
     ],
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ibexa/core": "~6.0.x-dev",
         "symfony/config": "^8.1",
         "symfony/dependency-injection": "^8.1",
@@ -66,5 +66,8 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": false
+    },
+    "replace": {
+        "ibexa/core-search": "*"
     }
 }
