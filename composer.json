@@ -68,6 +68,6 @@
         "allow-plugins": false
     },
     "replace": {
-        "ibexa/core-search": "*"
+        "ibexa/core-search": "^6.0"
     }
 }
