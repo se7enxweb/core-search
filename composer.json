@@ -61,5 +61,7 @@
     },
     "replace": {
         "ibexa/core-search": "self.version"
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
