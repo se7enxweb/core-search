@@ -12,6 +12,7 @@
     },
     "require-dev": {
         "deptrac/deptrac": "^4.2",
+        "monolog/monolog": "^3.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
